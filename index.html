@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1e3a5f" />
+
+    <title>Llumya — Extraescolars, casals i tallers al Vallès Oriental</title>
+    <meta
+      name="description"
+      content="Activitats extraescolars, animacions, esdeveniments, casals i tallers per a infants a Mollet del Vallès, Parets, Granollers i tot el Vallès Oriental. Inscripció en línia i quota mensual."
+    />
+    <link rel="canonical" href="https://llumya.es/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Llumya" />
+    <meta property="og:locale" content="ca_ES" />
+    <meta property="og:title" content="Llumya — Extraescolars al Vallès Oriental" />
+    <meta
+      property="og:description"
+      content="On cada infant descobreix la seva llum. Extraescolars, casals i tallers a escoles i AMPES del Vallès Oriental."
+    />
+    <meta property="og:url" content="https://llumya.es/" />
+    <meta property="og:image" content="https://llumya.es/llumya-hero.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Llumya" />
+
+    <!-- Datos estructurados: van en el HTML servido, no inyectados por React,
+         para que Google los vea sin tener que ejecutar JavaScript. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["LocalBusiness", "ChildCare"],
+            "@id": "https://llumya.es/#organization",
+            "name": "Llumya",
+            "slogan": "On cada infant descobreix la seva llum",
+            "url": "https://llumya.es",
+            "email": "info@llumya.es",
+            "image": "https://llumya.es/llumya-hero.jpeg",
+            "description": "Empresa d'activitats extraescolars, casals i tallers per a infants al Vallès Oriental.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "Barcelona",
+              "addressCountry": "ES"
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Mollet del Vallès" },
+              { "@type": "City", "name": "Parets del Vallès" },
+              { "@type": "City", "name": "Montornès del Vallès" },
+              { "@type": "City", "name": "Martorelles" },
+              { "@type": "City", "name": "La Llagosta" },
+              { "@type": "City", "name": "Santa Perpètua de Mogoda" },
+              { "@type": "City", "name": "Granollers" }
+            ],
+            "knowsLanguage": ["ca", "es"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://llumya.es/#website",
+            "url": "https://llumya.es",
+            "name": "Llumya",
+            "inLanguage": "ca",
+            "publisher": { "@id": "https://llumya.es/#organization" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
